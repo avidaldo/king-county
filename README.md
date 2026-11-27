@@ -36,12 +36,4 @@ The project is structured into sequential notebooks, each focusing on a critical
 
 ## Requirements
 
-The project uses standard Python data science libraries:
-- `numpy`, `pandas`
-- `matplotlib`, `seaborn`
-- `scikit-learn`
-- `xgboost` (for notebook 05)
-- `torch` (for notebook 06)
-- `kagglehub` (for data download)
-
-Ensure you have these installed within your environment (recommended to use `uv` as per course guidelines).
+[`requirements.txt`](requirements.txt) lists the libraries, with minimum versions: install them inside an environment with `pip install -r requirements.txt` (or `uv pip install -r requirements.txt`). `xgboost` is only for notebook 05, `torch` only for notebook 06, and `kagglehub` downloads the data.

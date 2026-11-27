@@ -1,0 +1,13 @@
+# Inside an environment: pip install -r requirements.txt
+# torch is only for 06-deep-learning. On a computer without an NVIDIA GPU, install the CPU build of PyTorch first, which is much smaller:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=2.3
+pandas>=3.0
+matplotlib>=3.10
+seaborn>=0.13
+scikit-learn>=1.9
+xgboost>=3.4
+joblib
+kagglehub>=0.4
+torch
+ipykernel
