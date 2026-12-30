@@ -29,8 +29,8 @@ The project is structured into sequential notebooks, each focusing on a critical
 | `02-repeated_ids.ipynb` | **Data Cleaning**. Handling duplicate entries for the same house sold multiple times. | Data Cleaning, Duplicates, Consistency. |
 | `03-temporal_leakage.ipynb` | **Splitting Strategy**. Why random splitting is dangerous for time-series-like data. Analysis of price trends over time. | **Temporal Split**, Data Leakage, Train/Test Split. |
 | `04a-preprocessing-step-by-step.ipynb` | **Feature Engineering (Step-by-Step)**. Detailed walkthrough of each preprocessing step for learning purposes. | Manual Feature Engineering, Data Leakage Prevention, Fit/Transform Paradigm. |
-| `04b-preprocessing-pipeline.ipynb` | **Feature Engineering (Production)**. Complete sklearn pipeline for end-to-end inference. | `sklearn.pipeline`, Custom Transformers, Production Deployment. |
-| `05-modeling.ipynb` | **Modeling & Evaluation**. Algorithm screening (Ridge, Lasso, RandomForest, GradientBoosting, XGBoost), multi-candidate hyperparameter tuning, and final evaluation. | Baseline, Linear Models, Ensembles, XGBoost, GridSearchCV, TimeSeriesSplit, Multi-model Tuning. |
+| `04b-preprocessing-pipeline.ipynb` | **Feature Engineering (Production)**. Complete sklearn pipeline for end-to-end inference, with its custom transformers in `preprocessing.py`. | `sklearn.pipeline`, Custom Transformers, Production Deployment. |
+| `05-modeling.ipynb` | **Modeling & Evaluation**. Algorithm screening (Ridge, Lasso, RandomForest, XGBoost), multi-candidate hyperparameter tuning, and final evaluation. | Baseline, Linear Models, Ensembles, XGBoost, GridSearchCV, TimeSeriesSplit, Multi-model Tuning. |
 | `06-deep-learning.ipynb` | **Deep Learning**. Building and training a neural network with PyTorch and comparing it against the best model from notebook 05. | PyTorch, Target Scaling, Batch Normalization, Dropout, Early Stopping, Train/Eval mode. |
 
 
